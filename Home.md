@@ -1,3 +1,1 @@
-Nomes:
-Guilherme Zymberg        R.A: 22.120.079-3
-Rafael Carraro Martins   R.A: 22.120.025-6
+[Lab02. Prática - Ticket Machine - Inspeção.pdf](https://github.com/rcarraro/Testes/files/12705319/Lab02.Pratica.-.Ticket.Machine.-.Inspecao.pdf)
