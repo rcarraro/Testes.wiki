@@ -1,5 +1,5 @@
-# [Ticket Machine](https://github.com/rcarraro/testes/wiki/home)
-## [Engenharia de Requisitos](https://github.com/rcarraro/testes/wiki/engenharia-de-requisitos)
+# Ticket Machine
+## [Engenharia de Requisitos](https://github.com/rcarraro/testes/wiki/home)
 * ### [Catálogo dos Atores](https://github.com/rcarraro/testes/wiki/catalago-dos-atores)
 * ### [Diagrama dos Casos de Uso](https://github.com/rcarraro/testes/wiki/casos-de-uso)
 * ### [Especificação](https://github.com/rcarraro/testes/wiki/especificacao)
