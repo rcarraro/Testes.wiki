@@ -1,4 +1,4 @@
-| Especificações |
+| Tipo | Especificação |
 | --- | --- |
 | **Identificador** | CSU01 |
 | **Identificador** | CSU01 |
