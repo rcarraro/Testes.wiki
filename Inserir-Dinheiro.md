@@ -1,15 +1,15 @@
 | Tipo | Especificação |
 | --- | --- |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
-| **Identificador** | CSU01 |
+| **Atoresr** | Cliente |
+| **Sumário** | Uma quantia de dinheiro é inserida na máquina. É importante
+ressaltar que essa quantia sempre é representada por uma única
+nota de papel-moeda. |
+| **Complexidade** | Médio |
+| **Regras de Negócio** | N/D |
+| **Pré-condições** | N/D |
+| **Pós-Condição** | O valor inserido é adicionado ao saldo total disponível. |
+| **Pontos de Inclusão** | N/D  |
+| **Pontos de Exclusão** | N/D  |
 
 **Fluxo Principal**
 
