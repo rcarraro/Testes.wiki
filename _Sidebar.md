@@ -1,5 +1,5 @@
 # Ticket Machine 
-[1. Engenharia de Requisitos](https://github.com/rcarraro/Testes/wiki/Engenharia-De-Requisitos#heading-to-achor) 
+[1. Engenharia de Requisitos](https://github.com/rcarraro/Testes/wiki/Engenharia-De-Requisitos#heading-to-anchor) 
 * ### 1.1 Catálogo dos Atores
 * ### 1.2 Diagrama dos Casos de Uso
 * ### 1.3 Especificação
