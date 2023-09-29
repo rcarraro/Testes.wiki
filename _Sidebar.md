@@ -1,4 +1,4 @@
-# [Ticket Machin](github.com/rcarraro/testes/wiki/home) 
+# [Ticket Machine](github.com/rcarraro/testes/wiki/home) 
 ## [Engenharia de Requisitos](github.com/rcarraro/testes/wiki/engenharia-de-requisitos)
 * [Catálogo dos Atores](github.com/rcarraro/testes/wiki/catalago-dos-atores)
 * [Diagrama dos Casos de Uso](github.com/rcarraro/testes/wiki/casos-de-uso)
