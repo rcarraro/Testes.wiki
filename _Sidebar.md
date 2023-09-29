@@ -1,3 +1,4 @@
+Ticket Machine
 ## 1. Engenharia de Requisitos 
 * ### 1.1 Catálogo dos Atores
 * ### 1.2 Diagrama dos Casos de Uso
