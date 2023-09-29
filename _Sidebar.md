@@ -2,7 +2,7 @@
 ## [Engenharia de Requisitos](https://github.com/rcarraro/testes/wiki/home)
 * ### [Catálogo dos Atores](https://github.com/rcarraro/testes/wiki/Catalago-Dos-Atores)
 * ### [Diagrama dos Casos de Uso](https://github.com/rcarraro/testes/wiki/Casos-De-Uso)
-* ### [Especificação](https://github.com/rcarraro/testes/wiki/Especificacao)
+* ### Especificações
 * > [CSU01 – Inserir dinheiro](https://github.com/rcarraro/testes/wiki/Inserir-Dinheiro)
 * > [CSU02 – Solicitar bilhete](https://github.com/rcarraro/testes/wiki/Solicitar-Bilhete)
 * > [CSU03 – Solicitar troco](https://github.com/rcarraro/testes/wiki/Solicitar-Troco)
