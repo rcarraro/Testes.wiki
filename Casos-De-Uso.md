@@ -1,1 +1,1 @@
-![a](https://github.com/rcarraro/Testes/tree/main/img\casouso.png)
+[[https://github.com/rcarraro/Testes/tree/main/img\casouso.png]]
