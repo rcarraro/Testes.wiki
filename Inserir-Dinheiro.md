@@ -1,6 +1,6 @@
-| Tipo | Especificação |
+| Tipo --- Especificação |
 | --- | --- |
-| **Atoresr** | Cliente |
+| **Atores** | Cliente |
 | **Sumário** | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda. |
 | **Complexidade** | Médio |
 | **Regras de Negócio** | N/D |
