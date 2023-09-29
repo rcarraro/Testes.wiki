@@ -20,7 +20,7 @@
 
 **Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.*
 
-| Cliente / Prestador | Sistema |
+| Ações do Ator | Ações do Sistema |
 | --- | --- |
 | | 1. O Sistema devolve a nota de papel-moeda. |
 | | 2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida |
