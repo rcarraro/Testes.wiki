@@ -12,5 +12,5 @@
 * [Diagrama de Seqüência – Inserir dinheiro](github.com/rcarraro/testes/wiki/seq-inserir-dinheiro)
 * [Diagrama de Seqüência – Solicitar bilhete](github.com/rcarraro/testes/wiki/seq-solicitar-bilhete)
 * [Diagrama de Seqüência – Solicitar troco](github.com/rcarraro/testes/wiki/seq-solicitar-troco)
-## Inspeção
-## Referências
+## Inspeção(github.com/rcarraro/testes/wiki/inspecao)
+## Referências(github.com/rcarraro/testes/wiki/referencias)
