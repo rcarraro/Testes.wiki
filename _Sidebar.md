@@ -6,6 +6,7 @@
 * > [CSU01 – Inserir dinheiro](https://github.com/rcarraro/testes/wiki/Inserir-Dinheiro)
 * > [CSU02 – Solicitar bilhete](https://github.com/rcarraro/testes/wiki/Solicitar-Bilhete)
 * > [CSU03 – Solicitar troco](https://github.com/rcarraro/testes/wiki/Solicitar-Troco)
+* [Protótipo](https://github.com/rcarraro/testes/wiki/Prototipo)
 ## Projeto Orientado a Objetos
 * ### [Diagrama de Classes Principal](https://github.com/rcarraro/testes/wiki/Principal)
 * ### [Diagrama de Classes de interação](https://github.com/rcarraro/testes/wiki/Interacao)
