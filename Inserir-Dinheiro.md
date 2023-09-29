@@ -11,19 +11,21 @@
 
 **Fluxo Principal**
 
+| Ações do Ator | Ações do Sistema |
+| --- | --- |
+| 1. O Cliente insere uma nota de papel-moeda. | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes |
+| | 4. O Sistema adiciona o valor ao saldo disponível. |
+| | 5. O Sistema informa que a nota de papel-moeda foi aceita. |
+| | 6. O sistema informa o saldo atual. Caso de Uso é encerrado |
+
+**Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.*
+
 | Cliente / Prestador | Sistema |
 | --- | --- |
-| 1. O Cliente / Prestador entra no perfil e vai para seus cartões salvos; | 2. O sistema exibe os cartões salvos; |
-| 3. O Cliente / Prestador seleciona a opção de cadastrar um novo cartão; | 4. O sistema solicita as informações do cartão; |
-| 5. O Cliente / Prestador entra com as informações do cartão; | 6. O sistema salva o cartão e confirma o sucesso da operação; |
-
-**Fluxo Alternativo - Alterações no cartão**
-
-| Cliente / Prestador | Sistema |
-| --- | --- |
-| 2.1. O Cliente / Prestador seleciona um dos cartões; | 2.2. O sistema exibe as informações do cartão; |
-| 2.3. O Cliente / Prestador solicita alterar as informações do cartão; | 2.4. O sistema solicita as novas informações; |
-| 2.5. O Cliente / Prestador entra com as novas informações; | 2.6. O sistema salva as novas informações e confirma o sucesso da operação; |
+| | 1. O Sistema devolve a nota de papel-moeda. |
+| | 2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida |
+| 3. O Cliente retira a nota de papel-moeda. | |
+| | 4. Volta ao passo 6 do Fluxo Principal |
 
 **Fluxo Alternativo - Remoção do Cartão**
 
