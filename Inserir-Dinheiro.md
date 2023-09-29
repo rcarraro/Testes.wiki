@@ -26,13 +26,3 @@
 | | 2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida |
 | 3. O Cliente retira a nota de papel-moeda. | |
 | | 4. Volta ao passo 6 do Fluxo Principal |
-
-**Fluxo Alternativo - Remoção do Cartão**
-
-| Cliente / Prestador | Sistema |
-| --- | --- |
-| 2.1.1. O Cliente / Prestador seleciona um dos cartões; | 2.1.2. O sistema exibe as informações do cartão; |
-| 2.1.3. O Cliente/ Prestador solicita a remoção do cartão; | 2.1.4. O sistema remove o cartão e confirma o sucesso da operação; |
-
-
-
