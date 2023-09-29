@@ -11,5 +11,5 @@
 * ## 2.3 Diagrama de Seqüência – Inserir dinheiro
 * ## 2.4 Diagrama de Seqüência – Solicitar bilhete
 * ## 2.5 Diagrama de Seqüência – Solicitar troco
-## 3. Inspeção
-## 4. Referências
+# 3. Inspeção
+# 4. Referências
