@@ -18,11 +18,4 @@
 | 1. O Cliente solicita devolução do saldo restante como troco | --- |
 | | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
 | | 3. O Sistema zera o valor do saldo |
-| | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
-
-**Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete**
-
-| Ações do Ator | Ações do Sistema |
-| --- | --- |
-| | 1. O Sistema informa que o saldo é insuficiente. |
-| | 2. Volta ao passo 3 do Fluxo Principal |
+| | 4. O sistema informa o saldo atual. Caso de Uso é encerrado. |
