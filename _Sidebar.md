@@ -4,7 +4,7 @@
 * ### [Diagrama dos Casos de Uso](https://github.com/rcarraro/testes/wiki/Casos-De-Uso)
 * ### Especificações
 * > [CSU01 – Inserir dinheiro](https://github.com/rcarraro/testes/wiki/CSU01-‐-Inserir-Dinheiro)
-* > [CSU02 – Solicitar bilhete](https://github.com/rcarraro/testes/wiki/CSU02---Solicitar-Bilhete)
+* > [CSU02 – Solicitar bilhete](https://github.com/rcarraro/testes/wiki/CSU02-‐-Solicitar-Bilhete)
 * > [CSU03 – Solicitar troco](https://github.com/rcarraro/testes/wiki/CSU03---Solicitar-Troco)
 * ### [Protótipo](https://github.com/rcarraro/testes/wiki/Prototipo)
 ## Projeto Orientado a Objetos
