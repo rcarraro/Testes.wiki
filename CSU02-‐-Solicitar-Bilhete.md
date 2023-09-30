@@ -1,11 +1,13 @@
 | Tipo | Especificação |
 | --- | --- |
+| **Identificador** | CSU01 |
+| **Nome** | Solicitar bilhete |
 | **Atores** | Cliente |
-| **Sumário** | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda. |
-| **Complexidade** | Médio |
+| **Sumário** | Um único bilhete de transporte é impresso |
+| **Complexidade** | Fácil |
 | **Regras de Negócio** | N/D |
 | **Pré-condições** | N/D |
-| **Pós-Condição** | O valor inserido é adicionado ao saldo total disponível. |
+| **Pós-Condição** | Um bilhete é impresso e seu valor é debitado do saldo disponível |
 | **Pontos de Inclusão** | N/D  |
 | **Pontos de Exclusão** | N/D  |
 
@@ -13,16 +15,12 @@
 
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 1. O Cliente insere uma nota de papel-moeda. | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes |
-| | 4. O Sistema adiciona o valor ao saldo disponível. |
-| | 5. O Sistema informa que a nota de papel-moeda foi aceita. |
-| | 6. O sistema informa o saldo atual. Caso de Uso é encerrado |
+| 1. O Cliente insere uma nota de papel-moeda. | 2. O Sistema verifica o saldo, debita o saldo e emite o bilhete. |
+| | 3. O sistema informa o saldo atual. Caso de Uso é encerrado |
 
-**Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.*
+**Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete**
 
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| | 1. O Sistema devolve a nota de papel-moeda. |
-| | 2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida |
-| 3. O Cliente retira a nota de papel-moeda. | |
-| | 4. Volta ao passo 6 do Fluxo Principal |
+| | 1. O Sistema informa que o saldo é insuficiente. |
+| | 2. Volta ao passo 3 do Fluxo Principal |
