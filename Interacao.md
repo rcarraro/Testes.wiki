@@ -1,0 +1,1 @@
+![](https://github.com/rcarraro/Testes/blob/main/img/interacao.png?raw=true)
