@@ -1,5 +1,6 @@
 | Tipo | Especificação |
 | --- | --- |
+| **Identificador** | CSU02 | 
 | **Nome** | Inserir Dinheiro |
 | **Atores** | Cliente |
 | **Sumário** | Uma quantia de dinheiro é inserida na máquina. |
