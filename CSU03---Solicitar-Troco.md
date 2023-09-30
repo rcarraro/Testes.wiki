@@ -15,7 +15,9 @@
 
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
-| 1. O Cliente solicita devolução do saldo restante como troco | 2. O Sistema verifica o saldo, debita o saldo e emite o bilhete. |
+| 1. O Cliente solicita devolução do saldo restante como troco | ** |
+| | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
+| | 3. O Sistema zera o valor do saldo |
 | | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
 
 **Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete**
