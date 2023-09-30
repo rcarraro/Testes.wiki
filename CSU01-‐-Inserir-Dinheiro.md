@@ -1,5 +1,6 @@
 | Tipo | Especificação |
 | --- | --- |
+| **Nome** | Inserir Dinheiro |
 | **Atores** | Cliente |
 | **Sumário** | Uma quantia de dinheiro é inserida na máquina. |
 | **Complexidade** | Médio |
