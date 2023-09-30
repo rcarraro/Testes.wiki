@@ -9,7 +9,7 @@
 * ### [Protótipo](https://github.com/rcarraro/testes/wiki/Prototipo)
 ## Projeto Orientado a Objetos
 * ### [Diagrama de Classes Principal](https://github.com/rcarraro/testes/wiki/diagrama-de-classes-principal)
-* ### [Diagrama de Classes de Interação](https://github.com/rcarraro/testes/wiki/diagrama-de-classes-interacao)
+* ### [Diagrama de Classes de Interação](https://github.com/rcarraro/testes/wiki/Diagrama-de-Classes-Interação)
 * ### [Diagrama de Sequência – Inserir dinheiro](https://github.com/rcarraro/testes/wiki/Diagramas-de-Sequência-‐-Inserir-Dinheiro)
 * ### [Diagrama de Sequência – Solicitar bilhete](https://github.com/rcarraro/testes/wiki/Diagramas-de-Sequência-‐-solicitar-bilhete)
 * ### [Diagrama de Sequência – Solicitar troco](https://github.com/rcarraro/testes/wiki/Diagramas-de-Sequência-‐-solicitar-troco)
